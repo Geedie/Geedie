@@ -1,28 +1,56 @@
 # Xin chào, mình là Huỳnh M. Đoàn (Geedie) 👋
 
-**Sinh viên Công nghệ Thông tin — Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)**
+**QA/QC Engineer · SDET · Sinh viên CNTT — ĐH Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)**
 
-Mình tập trung vào các hướng sau:
+Mình định hướng phát triển chuyên sâu trong mảng **Kiểm thử phần mềm (QA/QC)** và **Kỹ thuật đảm bảo chất lượng (SDET)** với nền tảng kỹ thuật hệ thống:
 
-- **Kiểm thử phần mềm, QA & Bảo mật API**: Shift-Left API QA, kiểm thử hợp đồng (Contract Testing), kiểm thử hiệu năng, OWASP API Security, và nghiên cứu đánh giá độ tin cậy của bài kiểm thử API sinh bởi AI (Khóa luận tốt nghiệp).
-- **Kỹ thuật Dữ liệu & BI (Data Engineering & BI)**: Xây dựng Data Warehouse, ETL/ELT pipeline (DuckDB, dbt, Mage AI, SQL Server, SSIS) và trực quan hóa dữ liệu (Power BI, Streamlit).
-- **Phát triển Web Full-stack**: Xây dựng giao diện hiện đại với React/Next.js/TypeScript và backend API với FastAPI/Express.js.
+- **Shift-Left API QA & Automation**: Thiết kế quality gate đa tầng cho REST API — functional testing, contract testing (Pact), property-based/fuzz testing (Schemathesis), kiểm thử hiệu năng (JMeter, k6) và kiểm thử bảo mật (OWASP API Top 10).
+- **AI-Driven Testing & Test Reliability**: Nghiên cứu đánh giá độ tin cậy, Semantic Oracle và chất lượng của test case sinh bởi AI/LLM (Khóa luận tốt nghiệp — DeepEval, Tree-sitter, Mutation Testing).
+- **Data Quality & Full-stack Understanding**: Nền tảng vững về Backend (FastAPI, Express.js), Frontend (React/Next.js) và Data QA (dbt data-quality tests, SQL Server/DuckDB reconciliation) giúp phân tích root cause nhanh và viết test sát kiến trúc hệ thống.
+
+---
+
+## 🔄 Quy trình & Hệ sinh thái QA/QC (Shift-Left Quality Gates)
+
+```mermaid
+flowchart LR
+    G1["1. Static & Unit (Ruff, ESLint, pytest, Vitest)"] --> G2["2. API & Contract (Playwright, Postman, Pact, Schemathesis)"]
+    G2 --> G3["3. Security & Perf (OWASP API, JMeter, k6, SLO)"]
+    G3 --> G4["4. AI & Data QA (DeepEval, Tree-sitter, dbt DQ Tests)"]
+    G4 --> G5["5. CI/CD & Reporting (GitHub Actions, Docker, Allure, OTel)"]
+```
+
+---
+
+## 📊 Phân bổ trọng tâm năng lực
+
+```mermaid
+pie showData
+    title Phân bổ năng lực kỹ thuật & QA/QC (%)
+    "API, E2E & Contract Testing" : 35
+    "Security, Performance & AI Test Eval" : 25
+    "Data Quality, Warehouse & BI" : 20
+    "Backend & Frontend Development" : 15
+    "CI/CD, Docker & Systems (C/C++)" : 5
+```
+
+---
+
+## 🎯 Ma trận năng lực QA/QC & Mức độ thành thạo
+
+| Lĩnh vực QA/QC | Mức độ trực quan | Công cụ & Kỹ thuật chính | Phạm vi áp dụng |
+| :--- | :--- | :--- | :--- |
+| **API & Contract Testing** | `█████████░ 90%` | Playwright API, Postman, Pact, Schemathesis, OpenAPI, Zod/Pydantic | REST API, Schema & Contract verification |
+| **Test Automation (E2E / Unit / Integration)** | `█████████░ 90%` | Playwright, pytest, Vitest, Testing Library, Testcontainers | Web UI, Backend services, Regression suites |
+| **AI-Driven Testing & Evaluation** | `████████░░ 85%` | DeepEval, Semantic Oracle, Tree-sitter AST, Mutation Testing (`mutmut`) | Đánh giá độ tin cậy test case sinh bởi AI/LLM |
+| **API Security & Governance** | `████████░░ 80%` | OWASP API Security, JWT/Authz Testing, MCP Governance, Policy Guard | Kiểm thử lỗ hổng bảo mật & kiểm soát policy |
+| **Performance & Load Testing** | `████████░░ 80%` | Apache JMeter (Load/Stress/Spike), k6, SLO Benchmarking | Đo lường thông lượng, độ trễ & tìm bottleneck |
+| **Data Quality & Pipeline Testing** | `████████░░ 80%` | dbt data-quality tests, SQL Server/DuckDB reconciliation, Python profiling | Kiểm thử ETL/ELT, đối soát dữ liệu Data Warehouse |
+| **CI/CD, Observability & Reporting** | `████████░░ 80%` | GitHub Actions, Docker/Compose, Allure Report, OpenTelemetry | Tự động hóa pipeline kiểm thử & truy vết lỗi |
 
 ---
 
 ## 🛠️ Tech Stack
-
-### Ngôn ngữ lập trình
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL%20(T--SQL)-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash/Shell](https://img.shields.io/badge/Bash%2FShell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### Kiểm thử phần mềm, QA & Bảo mật
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
@@ -38,23 +66,29 @@ Mình tập trung vào các hướng sau:
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
 ![OWASP API Security](https://img.shields.io/badge/OWASP%20API%20Security-000000?style=flat-square&logo=owasp&logoColor=white)
 
-### Frontend & Backend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
-![Radix UI / shadcn/ui](https://img.shields.io/badge/Radix%20UI%20%2F%20shadcn%2Fui-161618?style=flat-square&logo=radixui&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
-![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+### Ngôn ngữ lập trình
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL%20(T--SQL)-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash/Shell](https://img.shields.io/badge/Bash%2FShell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Nền tảng Backend, Frontend & Dữ liệu (Hỗ trợ SDET / Data QA)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-
-### Dữ liệu, BI & AI/ML
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![Mage AI](https://img.shields.io/badge/Mage%20AI-6A4DFF?style=flat-square)
@@ -63,12 +97,7 @@ Mình tập trung vào các hướng sau:
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Tree-sitter](https://img.shields.io/badge/Tree--sitter-257A3F?style=flat-square)
-![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=flat-square)
 
 ### Cơ sở dữ liệu & DevOps
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -86,10 +115,11 @@ Mình tập trung vào các hướng sau:
 
 ## 🚀 Dự án nổi bật
 
-| Dự án | Mô tả | Công nghệ chính |
+| Dự án | Trọng tâm | Mô tả |
 | :--- | :--- | :--- |
-| [`api-guard-qa-suite`](https://github.com/Geedie/api-guard-qa-suite) | Bộ công cụ kiểm thử API Shift-Left đa cổng tích hợp OWASP Security, Contract Testing, kiểm thử hiệu năng và MCP Governance. | TypeScript, Playwright, Pact, k6, Express, OpenTelemetry, Docker |
-| [`t-apit-evalbench`](https://github.com/Geedie/t-apit-evalbench) | Bộ benchmark đánh giá độ tin cậy đa chiều và Semantic Oracle cho các bài kiểm thử REST API do AI sinh ra. | Python, FastAPI, pytest, Schemathesis, DeepEval, Tree-sitter, Docker |
+| [`api-guard-qa-suite`](https://github.com/Geedie/api-guard-qa-suite) | **Flagship API QA & Security** | Bộ công cụ Shift-Left API QA đa cổng tích hợp OWASP Security, Contract Testing (Pact), Performance (k6), OpenTelemetry & MCP Governance. |
+| [`t-apit-evalbench`](https://github.com/Geedie/t-apit-evalbench) | **Flagship AI Test Eval** | Bộ benchmark đánh giá độ tin cậy đa chiều và Semantic Oracle cho REST API tests sinh bởi AI (FastAPI, pytest, Schemathesis, DeepEval, Tree-sitter, Docker). |
+
 ---
 
 ## 📫 Kết nối
