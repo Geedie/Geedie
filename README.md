@@ -1,11 +1,11 @@
 # Xin chào, mình là Huỳnh M. Đoàn (Geedie) 👋
 
-**QA/QC Engineer · SDET · Sinh viên CNTT — ĐH Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)**
+**QA/QC Engineer · SDET · Sinh viên CNTT - ĐH Khoa học Tự nhiên, ĐHQG-HCM (HCMUS)**
 
 Mình định hướng phát triển chuyên sâu trong mảng **Kiểm thử phần mềm (QA/QC)** và **Kỹ thuật đảm bảo chất lượng (SDET)** với nền tảng kỹ thuật hệ thống:
 
-- **Shift-Left API QA & Automation**: Thiết kế quality gate đa tầng cho REST API — functional testing, contract testing (Pact), property-based/fuzz testing (Schemathesis), kiểm thử hiệu năng (JMeter, k6) và kiểm thử bảo mật (OWASP API Top 10).
-- **AI-Driven Testing & Test Reliability**: Nghiên cứu đánh giá độ tin cậy, Semantic Oracle và chất lượng của test case sinh bởi AI/LLM (Khóa luận tốt nghiệp — DeepEval, Tree-sitter, Mutation Testing).
+- **Shift-Left API QA & Automation**: Thiết kế quality gate đa tầng cho REST API - functional testing, contract testing (Pact), property-based/fuzz testing (Schemathesis), kiểm thử hiệu năng (JMeter, k6) và kiểm thử bảo mật (OWASP API Top 10).
+- **AI-Driven Testing & Test Reliability**: Nghiên cứu đánh giá độ tin cậy, Semantic Oracle và chất lượng của test case sinh bởi AI/LLM (Khóa luận tốt nghiệp - DeepEval, Tree-sitter, Mutation Testing).
 - **Data Quality & Full-stack Understanding**: Nền tảng vững về Backend (FastAPI, Express.js), Frontend (React/Next.js) và Data QA (dbt data-quality tests, SQL Server/DuckDB reconciliation) giúp phân tích root cause nhanh và viết test sát kiến trúc hệ thống.
 
 ---
@@ -36,7 +36,7 @@ pie showData
 
 ---
 
-## 🎯 Ma trận năng lực QA/QC & Mức độ thành thạo
+## 🎯 QA/QC & Mức độ thành thạo
 
 | Lĩnh vực QA/QC | Mức độ trực quan | Công cụ & Kỹ thuật chính | Phạm vi áp dụng |
 | :--- | :--- | :--- | :--- |
