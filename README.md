@@ -10,7 +10,7 @@ Mình tập trung vào các hướng sau:
 
 ---
 
-## 🛠️ Tech Stack (Tổng hợp từ các repository)
+## 🛠️ Tech Stack
 
 ### Ngôn ngữ lập trình
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -84,15 +84,12 @@ Mình tập trung vào các hướng sau:
 
 ---
 
-## 🚀 Dự án nổi bật (Public)
+## 🚀 Dự án nổi bật
 
 | Dự án | Mô tả | Công nghệ chính |
 | :--- | :--- | :--- |
 | [`api-guard-qa-suite`](https://github.com/Geedie/api-guard-qa-suite) | Bộ công cụ kiểm thử API Shift-Left đa cổng tích hợp OWASP Security, Contract Testing, kiểm thử hiệu năng và MCP Governance. | TypeScript, Playwright, Pact, k6, Express, OpenTelemetry, Docker |
 | [`t-apit-evalbench`](https://github.com/Geedie/t-apit-evalbench) | Bộ benchmark đánh giá độ tin cậy đa chiều và Semantic Oracle cho các bài kiểm thử REST API do AI sinh ra. | Python, FastAPI, pytest, Schemathesis, DeepEval, Tree-sitter, Docker |
-| [`ADB_PetCareX`](https://github.com/Geedie/ADB_PetCareX) | Ứng dụng web quản lý dịch vụ chăm sóc thú cưng. | TypeScript, React, Vite, Tailwind CSS, MUI, Radix UI |
-| [`TOWER_DEFENSE_07`](https://github.com/Geedie/TOWER_DEFENSE_07) & [`Bus_booking_app`](https://github.com/Geedie/Bus_booking_app) | Các đồ án game Tower Defense và ứng dụng đặt vé xe khách. | C++, C |
-
 ---
 
 ## 📫 Kết nối
